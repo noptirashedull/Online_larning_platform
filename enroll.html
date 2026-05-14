@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Enroll - CookMaster</title>
+  <link rel="stylesheet" href="olpf.css/olp.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <h1>CookMaster</h1>
+    </div>
+     <style>
+  nav {
+    background-color: #ff6f61;
+    padding: 10px 0;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  }
+
+  .nav {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+  }
+
+  .nav li {
+    margin: 0 20px;
+  }
+
+  .nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+    padding: 8px 14px;
+    border-radius: 6px;
+    transition: background-color 0.3s, color 0.3s;
+  }
+
+  .nav a:hover {
+    background-color: #fff0e1;
+    color: #ff6f61;
+  }
+</style>
+
+<nav>
+  <ul class="nav">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="course detail.html">Courses</a></li>
+    <li><a href="enroll.html">Enroll</a></li>
+    <li><a href="caculator.html">Fee Calculator</a></li>
+  </ul>
+</nav>
+  </header>
+
+  <section class="container">
+    <h2>Enroll in a Course</h2>
+    <form onsubmit="return validateForm()">
+      <label for="name">Full Name:</label><br>
+      <input type="text" id="name" name="name" required><br><br>
+
+      <label for="email">Email Address:</label><br>
+      <input type="email" id="email" name="email" required><br><br>
+
+      <label for="course">Choose Course:</label><br>
+      <select id="course" name="course">
+        <option>Italian Cuisine</option>
+        <option>Japanese Cooking</option>
+        <option>Bangla Cuisine</option>
+      </select><br><br>
+
+      <input type="submit" value="Enroll Now">
+    </form>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2025 CookMaster. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>

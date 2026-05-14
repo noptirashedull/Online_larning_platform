@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CookMaster - Home</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #fef6f9;
+      color: #333;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(135deg, #ff9a9e 0%, #fad0c4 100%);
+      padding: 80px 20px;
+      text-align: center;
+      color: #fff;
+    }
+
+    .hero h2 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+      font-weight: bold;
+    }
+
+    .hero p {
+      font-size: 1.3rem;
+    }
+
+    .hero .btn {
+      margin-top: 20px;
+      padding: 12px 25px;
+      background-color: #fff;
+      color: #d6336c;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+      transition: 0.3s;
+    }
+
+    .hero .btn:hover {
+      background-color: #f8d7da;
+      color: #c9184a;
+    }
+
+    /* Featured Courses */
+    .featured {
+      padding: 50px 20px;
+      background: #fff0f6;
+    }
+
+    .featured h3 {
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 2rem;
+      color: #c2185b;
+    }
+
+    .course-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 25px;
+      justify-content: center;
+    }
+
+    .course-card {
+      background-color: #ffffff;
+      width: 280px;
+      padding: 15px;
+      border-radius: 15px;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+      text-align: center;
+      transition: 0.3s;
+    }
+
+    .course-card:hover {
+      transform: scale(1.03);
+    }
+
+    .course-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    .course-card h4 {
+      margin-top: 15px;
+      color: #880e4f;
+    }
+
+    .course-card p {
+      margin-top: 5px;
+      font-weight: bold;
+      color: #ad1457;
+    }
+
+    /* Testimonials */
+    .testimonials {
+      background: linear-gradient(to right, #fbc2eb, #a6c1ee);
+      padding: 50px 20px;
+      color: #fff;
+    }
+
+    .testimonials h3 {
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 2rem;
+    }
+
+    .testimonial {
+      background: rgba(255, 255, 255, 0.2);
+      max-width: 600px;
+      margin: 15px auto;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .testimonial p {
+      font-style: italic;
+      color: #fff;
+    }
+
+    .testimonial span {
+      display: block;
+      margin-top: 10px;
+      text-align: right;
+      font-weight: bold;
+      color: #fff;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .course-grid {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .hero h2 {
+        font-size: 2rem;
+      }
+
+      .featured h3, .testimonials h3 {
+        font-size: 1.6rem;
+      }
+    }
+  </style>
+  <style>
+  nav {
+    background-color: #ff6f61;
+    padding: 10px 0;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  }
+
+  .nav {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+  }
+
+  .nav li {
+    margin: 0 20px;
+  }
+
+  .nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+    padding: 8px 14px;
+    border-radius: 6px;
+    transition: background-color 0.3s, color 0.3s;
+  }
+
+  .nav a:hover {
+    background-color: #fff0e1;
+    color: #ff6f61;
+  }
+</style>
+
+<nav>
+  <ul class="nav">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="course detail.html">Courses</a></li>
+    <li><a href="enroll.html">Enroll</a></li>
+    <li><a href="caculator.html">Fee Calculator</a></li>
+  </ul>
+</nav>
+
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <h2>Master the Art of Cooking</h2>
+      <p>Learn from expert chefs at your own pace</p>
+    </div>
+  </section>
+
+  <!-- Featured Courses -->
+  <section class="featured">
+    <div class="container">
+      <h3>Featured Cooking Courses</h3>
+      <div class="course-grid">
+        <div class="course-card">
+          <img src="OLP img/italian front.jpg" alt="Italian Cooking" />
+          <h4>Italian Cuisine Masterclass</h4>
+          <p>Price: 12000 YEN | Beginner</p>
+        </div>
+        <div class="course-card">
+          <img src="OLP img/japanese olp.jpg" alt="Japanese Cooking" />
+          <h4>Traditional Japanese Cooking</h4>
+          <p>Price: 15000 YEN | Intermediate</p>
+        </div>
+        <div class="course-card">
+          <img src="OLP img/food 1.jpeg" alt="Bangla Cuisine" />
+          <h4>Bangla Cuisine</h4>
+          <p>Price: 13000 YEN | All Levels</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="testimonials">
+    <div class="container">
+      <h3>What Our Students Say</h3>
+      <div class="testimonial">
+        <p>"I learned to cook authentic Italian dishes in just a few weeks! Highly recommended."</p>
+        <span>- Maria</span>
+      </div>
+      <div class="testimonial">
+        <p>"Bangla Cuisine course was so detailed and the instructor was amazing!"</p>
+        <span>- Tawhid</span>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>
